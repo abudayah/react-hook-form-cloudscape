@@ -4,6 +4,9 @@ import { describe, expect, it, vi } from "vitest";
 
 import CToggle from "./toggle";
 
+const getToggle = (name: string) =>
+  screen.queryByRole("switch", { name }) ?? screen.getByRole("checkbox", { name });
+
 describe("CToggle", () => {
   it("preserves the React Hook Form blur handler when an external onBlur is provided", () => {
     const externalOnBlur = vi.fn();
@@ -26,7 +29,7 @@ describe("CToggle", () => {
 
     render(<Form />);
 
-    fireEvent.blur(screen.getByRole("checkbox", { name: "Enabled" }));
+    fireEvent.blur(getToggle("Enabled"));
 
     expect(externalOnBlur).toHaveBeenCalledTimes(1);
     expect(screen.getByText("touched")).toBeInTheDocument();
@@ -47,6 +50,6 @@ describe("CToggle", () => {
 
     render(<Form />);
 
-    expect(screen.getByRole("checkbox", { name: "Enabled" })).toBeDisabled();
+    expect(getToggle("Enabled")).toBeDisabled();
   });
 });
