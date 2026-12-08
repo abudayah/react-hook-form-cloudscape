@@ -26,7 +26,7 @@ jobs:
         run: npm ci
 
       - name: Install latest Cloudscape without changing the lockfile
-        run: npm install --no-save --package-lock=false @cloudscape-design/components@latest
+        run: npm install --no-save @cloudscape-design/components@latest
 
       - name: Type-check tests
         run: npm run typecheck:tests
