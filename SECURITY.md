@@ -1,3 +1,12 @@
+## Supported Versions
+
+Only the `2.x` release line is actively maintained and receives security updates. Versions `< 2.0.0` are deprecated and no longer supported.
+
+| Version | Supported |
+| ------- | --------- |
+| 2.x     | Yes       |
+| < 2.0   | No        |
+
 ## Reporting a Vulnerability
 
 Please use GitHub's private vulnerability reporting:
