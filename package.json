@@ -15,6 +15,7 @@
     "type": "git",
     "url": "git+https://github.com/abudayah/react-hook-form-cloudscape.git"
   },
+  "homepage": "https://abudayah.github.io/react-hook-form-cloudscape",
   "license": "MIT",
   "type": "module",
   "exports": {
